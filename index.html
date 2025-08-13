@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mix Tech - Innovative Digital Solutions</title>
+    <meta name="description" content="Mix Tech provides professional website design, AI agent creation, and custom chatbot development services.">
+    <meta name="keywords" content="website design, AI agents, chatbot development, digital solutions">
+    <link rel="icon" type="image/png" href="src/images/favicon.png">
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <img src="src/images/favicon.png" alt="Mix Tech Logo" class="nav__logo-img">
+                <span class="nav__logo-text">Mix Tech</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link" data-en="Home" data-fr="Accueil">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link" data-en="About" data-fr="À propos">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link" data-en="Services" data-fr="Services">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#portfolio" class="nav__link" data-en="Portfolio" data-fr="Portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link" data-en="Testimonials" data-fr="Témoignages">Testimonials</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link" data-en="Contact" data-fr="Contact">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="nav__language">
+                    <button class="lang-btn" onclick="switchLanguage('en')">EN</button>
+                    <button class="lang-btn" onclick="switchLanguage('fr')">FR</button>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__content">
+                    <h1 class="home__title" data-en="Innovative Digital Solutions for Your Business" data-fr="Solutions Numériques Innovantes pour Votre Entreprise">
+                        Innovative Digital Solutions for Your Business
+                    </h1>
+                    <p class="home__description" data-en="Transform your business with our cutting-edge web design, AI agents, and custom chatbot solutions." data-fr="Transformez votre entreprise avec nos solutions de pointe en conception web, agents IA et chatbots personnalisés.">
+                        Transform your business with our cutting-edge web design, AI agents, and custom chatbot solutions.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="#services" class="button button--primary" data-en="Get Started" data-fr="Commencer">Get Started</a>
+                        <a href="#contact" class="button button--secondary" data-en="Contact Us" data-fr="Nous Contacter">Contact Us</a>
+                    </div>
+                </div>
+                <div class="home__img">
+                    <img src="src/images/hero_section.png" alt="Digital Solutions" class="home__img-main">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview Section -->
+        <section class="services-overview section">
+            <div class="container">
+                <h2 class="section__title" data-en="Our Services" data-fr="Nos Services">Our Services</h2>
+                <div class="services-overview__container grid">
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <img src="src/images/icon_website_design.png" alt="Website Design">
+                        </div>
+                        <h3 class="service-card__title" data-en="Website Design & Development" data-fr="Conception et Développement Web">Website Design & Development</h3>
+                        <p class="service-card__description" data-en="Responsive, modern, and SEO-friendly websites that drive results." data-fr="Sites web réactifs, modernes et optimisés SEO qui génèrent des résultats.">
+                            Responsive, modern, and SEO-friendly websites that drive results.
+                        </p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <img src="src/images/icon_ai_agent.png" alt="AI Agent Creation">
+                        </div>
+                        <h3 class="service-card__title" data-en="AI Agent Creation" data-fr="Création d'Agents IA">AI Agent Creation</h3>
+                        <p class="service-card__description" data-en="Automate business tasks, lead generation, and data processing with intelligent AI agents." data-fr="Automatisez les tâches commerciales, la génération de leads et le traitement des données avec des agents IA intelligents.">
+                            Automate business tasks, lead generation, and data processing with intelligent AI agents.
+                        </p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <img src="src/images/icon_chatbot_development.png" alt="Chatbot Development">
+                        </div>
+                        <h3 class="service-card__title" data-en="Custom Chatbot Development" data-fr="Développement de Chatbots Personnalisés">Custom Chatbot Development</h3>
+                        <p class="service-card__description" data-en="Interactive bots for websites, Facebook, and WhatsApp to enhance customer engagement." data-fr="Bots interactifs pour sites web, Facebook et WhatsApp pour améliorer l'engagement client.">
+                            Interactive bots for websites, Facebook, and WhatsApp to enhance customer engagement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__content">
+                    <h2 class="section__title" data-en="About Mix Tech" data-fr="À Propos de Mix Tech">About Mix Tech</h2>
+                    <p class="about__description" data-en="Mix Tech is a leading digital solutions provider specializing in innovative web technologies and AI-powered automation. Founded with a vision to transform businesses through cutting-edge digital solutions, we help companies leverage the power of modern technology to achieve their goals." data-fr="Mix Tech est un fournisseur leader de solutions numériques spécialisé dans les technologies web innovantes et l'automatisation alimentée par l'IA. Fondée avec la vision de transformer les entreprises grâce à des solutions numériques de pointe, nous aidons les entreprises à exploiter la puissance de la technologie moderne pour atteindre leurs objectifs.">
+                        Mix Tech is a leading digital solutions provider specializing in innovative web technologies and AI-powered automation. Founded with a vision to transform businesses through cutting-edge digital solutions, we help companies leverage the power of modern technology to achieve their goals.
+                    </p>
+                    
+                    <div class="about__features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle feature__icon"></i>
+                            <span data-en="Professional Expertise" data-fr="Expertise Professionnelle">Professional Expertise</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle feature__icon"></i>
+                            <span data-en="Innovative Technology" data-fr="Technologie Innovante">Innovative Technology</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle feature__icon"></i>
+                            <span data-en="24/7 Support" data-fr="Support 24/7">24/7 Support</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle feature__icon"></i>
+                            <span data-en="Custom Solutions" data-fr="Solutions Personnalisées">Custom Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__img">
+                    <img src="src/images/hero_section.png" alt="About Mix Tech" class="about__img-main">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <h2 class="section__title" data-en="Our Services" data-fr="Nos Services">Our Services</h2>
+                <p class="section__subtitle" data-en="Comprehensive digital solutions tailored to your business needs" data-fr="Solutions numériques complètes adaptées aux besoins de votre entreprise">
+                    Comprehensive digital solutions tailored to your business needs
+                </p>
+                
+                <div class="services__container grid">
+                    <div class="service-detail">
+                        <div class="service-detail__icon">
+                            <img src="src/images/icon_website_design.png" alt="Website Design">
+                        </div>
+                        <h3 class="service-detail__title" data-en="Website Design & Development" data-fr="Conception et Développement Web">Website Design & Development</h3>
+                        <p class="service-detail__description" data-en="Create stunning, responsive websites that convert visitors into customers. Our designs are modern, fast-loading, and optimized for search engines." data-fr="Créez des sites web époustouflants et réactifs qui convertissent les visiteurs en clients. Nos conceptions sont modernes, à chargement rapide et optimisées pour les moteurs de recherche.">
+                            Create stunning, responsive websites that convert visitors into customers. Our designs are modern, fast-loading, and optimized for search engines.
+                        </p>
+                        <ul class="service-detail__features">
+                            <li data-en="Responsive Design" data-fr="Design Réactif">Responsive Design</li>
+                            <li data-en="SEO Optimization" data-fr="Optimisation SEO">SEO Optimization</li>
+                            <li data-en="Fast Loading Speed" data-fr="Vitesse de Chargement Rapide">Fast Loading Speed</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-detail">
+                        <div class="service-detail__icon">
+                            <img src="src/images/icon_ai_agent.png" alt="AI Agent Creation">
+                        </div>
+                        <h3 class="service-detail__title" data-en="AI Agent Creation" data-fr="Création d'Agents IA">AI Agent Creation</h3>
+                        <p class="service-detail__description" data-en="Automate your business processes with intelligent AI agents that handle tasks, generate leads, and process data efficiently." data-fr="Automatisez vos processus métier avec des agents IA intelligents qui gèrent les tâches, génèrent des leads et traitent les données efficacement.">
+                            Automate your business processes with intelligent AI agents that handle tasks, generate leads, and process data efficiently.
+                        </p>
+                        <ul class="service-detail__features">
+                            <li data-en="Task Automation" data-fr="Automatisation des Tâches">Task Automation</li>
+                            <li data-en="Lead Generation" data-fr="Génération de Leads">Lead Generation</li>
+                            <li data-en="Data Processing" data-fr="Traitement des Données">Data Processing</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-detail">
+                        <div class="service-detail__icon">
+                            <img src="src/images/icon_chatbot_development.png" alt="Chatbot Development">
+                        </div>
+                        <h3 class="service-detail__title" data-en="Custom Chatbot Development" data-fr="Développement de Chatbots Personnalisés">Custom Chatbot Development</h3>
+                        <p class="service-detail__description" data-en="Enhance customer engagement with interactive chatbots for your website, Facebook, and WhatsApp channels." data-fr="Améliorez l'engagement client avec des chatbots interactifs pour votre site web, Facebook et les canaux WhatsApp.">
+                            Enhance customer engagement with interactive chatbots for your website, Facebook, and WhatsApp channels.
+                        </p>
+                        <ul class="service-detail__features">
+                            <li data-en="Multi-Platform Support" data-fr="Support Multi-Plateforme">Multi-Platform Support</li>
+                            <li data-en="Natural Language Processing" data-fr="Traitement du Langage Naturel">Natural Language Processing</li>
+                            <li data-en="24/7 Customer Support" data-fr="Support Client 24/7">24/7 Customer Support</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="services__cta">
+                    <a href="#contact" class="button button--primary" data-en="Request a Quote" data-fr="Demander un Devis">Request a Quote</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <h2 class="section__title" data-en="Our Projects" data-fr="Nos Projets">Our Projects</h2>
+                <p class="section__subtitle" data-en="Showcasing our latest work and successful implementations" data-fr="Présentation de nos derniers travaux et implémentations réussies">
+                    Showcasing our latest work and successful implementations
+                </p>
+                
+                <div class="portfolio__container grid">
+                    <div class="portfolio-item">
+                        <img src="src/images/hero_section.png" alt="Project 1" class="portfolio-item__img">
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title" data-en="E-commerce Platform" data-fr="Plateforme E-commerce">E-commerce Platform</h3>
+                            <p class="portfolio-item__description" data-en="Modern e-commerce solution with AI-powered recommendations" data-fr="Solution e-commerce moderne avec recommandations alimentées par l'IA">
+                                Modern e-commerce solution with AI-powered recommendations
+                            </p>
+                            <a href="#" class="portfolio-item__link" data-en="View More" data-fr="Voir Plus">View More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item">
+                        <img src="src/images/hero_section.png" alt="Project 2" class="portfolio-item__img">
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title" data-en="Corporate Website" data-fr="Site Web d'Entreprise">Corporate Website</h3>
+                            <p class="portfolio-item__description" data-en="Professional corporate website with integrated chatbot" data-fr="Site web d'entreprise professionnel avec chatbot intégré">
+                                Professional corporate website with integrated chatbot
+                            </p>
+                            <a href="#" class="portfolio-item__link" data-en="View More" data-fr="Voir Plus">View More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item">
+                        <img src="src/images/hero_section.png" alt="Project 3" class="portfolio-item__img">
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title" data-en="AI Automation System" data-fr="Système d'Automatisation IA">AI Automation System</h3>
+                            <p class="portfolio-item__description" data-en="Custom AI agent for business process automation" data-fr="Agent IA personnalisé pour l'automatisation des processus métier">
+                                Custom AI agent for business process automation
+                            </p>
+                            <a href="#" class="portfolio-item__link" data-en="View More" data-fr="Voir Plus">View More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item">
+                        <img src="src/images/hero_section.png" alt="Project 4" class="portfolio-item__img">
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title" data-en="Mobile App Interface" data-fr="Interface d'Application Mobile">Mobile App Interface</h3>
+                            <p class="portfolio-item__description" data-en="Responsive mobile application with modern UI/UX" data-fr="Application mobile réactive avec UI/UX moderne">
+                                Responsive mobile application with modern UI/UX
+                            </p>
+                            <a href="#" class="portfolio-item__link" data-en="View More" data-fr="Voir Plus">View More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item">
+                        <img src="src/images/hero_section.png" alt="Project 5" class="portfolio-item__img">
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title" data-en="WhatsApp Bot Solution" data-fr="Solution Bot WhatsApp">WhatsApp Bot Solution</h3>
+                            <p class="portfolio-item__description" data-en="Custom WhatsApp chatbot for customer service" data-fr="Chatbot WhatsApp personnalisé pour le service client">
+                                Custom WhatsApp chatbot for customer service
+                            </p>
+                            <a href="#" class="portfolio-item__link" data-en="View More" data-fr="Voir Plus">View More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item">
+                        <img src="src/images/hero_section.png" alt="Project 6" class="portfolio-item__img">
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title" data-en="Data Analytics Dashboard" data-fr="Tableau de Bord d'Analyse de Données">Data Analytics Dashboard</h3>
+                            <p class="portfolio-item__description" data-en="Interactive dashboard with real-time data visualization" data-fr="Tableau de bord interactif avec visualisation de données en temps réel">
+                                Interactive dashboard with real-time data visualization
+                            </p>
+                            <a href="#" class="portfolio-item__link" data-en="View More" data-fr="Voir Plus">View More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio__cta">
+                    <a href="#contact" class="button button--primary" data-en="Have a Project in Mind?" data-fr="Avez-vous un Projet en Tête?">Have a Project in Mind?</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <h2 class="section__title" data-en="What Our Clients Say" data-fr="Ce Que Disent Nos Clients">What Our Clients Say</h2>
+                
+                <div class="testimonials__container grid">
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text" data-en="Mix Tech transformed our business with their innovative AI solutions. The chatbot they developed increased our customer engagement by 300%." data-fr="Mix Tech a transformé notre entreprise avec leurs solutions IA innovantes. Le chatbot qu'ils ont développé a augmenté notre engagement client de 300%.">
+                                "Mix Tech transformed our business with their innovative AI solutions. The chatbot they developed increased our customer engagement by 300%."
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <img src="src/images/hero_section.png" alt="Client 1" class="testimonial__img">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Sarah Johnson</h4>
+                                <span class="testimonial__position" data-en="CEO, TechStart Inc." data-fr="PDG, TechStart Inc.">CEO, TechStart Inc.</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text" data-en="The website they created for us is not only beautiful but also highly functional. Our online sales have doubled since the launch." data-fr="Le site web qu'ils ont créé pour nous n'est pas seulement beau mais aussi très fonctionnel. Nos ventes en ligne ont doublé depuis le lancement.">
+                                "The website they created for us is not only beautiful but also highly functional. Our online sales have doubled since the launch."
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <img src="src/images/hero_section.png" alt="Client 2" class="testimonial__img">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Michael Chen</h4>
+                                <span class="testimonial__position" data-en="Founder, Digital Marketplace" data-fr="Fondateur, Digital Marketplace">Founder, Digital Marketplace</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text" data-en="Professional, reliable, and innovative. Mix Tech delivered exactly what we needed and more. Highly recommended!" data-fr="Professionnel, fiable et innovant. Mix Tech a livré exactement ce dont nous avions besoin et plus encore. Hautement recommandé!">
+                                "Professional, reliable, and innovative. Mix Tech delivered exactly what we needed and more. Highly recommended!"
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <img src="src/images/hero_section.png" alt="Client 3" class="testimonial__img">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Emma Rodriguez</h4>
+                                <span class="testimonial__position" data-en="Marketing Director, Global Solutions" data-fr="Directrice Marketing, Global Solutions">Marketing Director, Global Solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title" data-en="Contact Us" data-fr="Nous Contacter">Contact Us</h2>
+                <p class="section__subtitle" data-en="Ready to transform your business? Get in touch with us today!" data-fr="Prêt à transformer votre entreprise? Contactez-nous dès aujourd'hui!">
+                    Ready to transform your business? Get in touch with us today!
+                </p>
+                
+                <div class="contact__container grid">
+                    <div class="contact__form">
+                        <form id="contact-form" class="form">
+                            <div class="form__group">
+                                <input type="text" id="name" name="name" class="form__input" placeholder=" " required>
+                                <label for="name" class="form__label" data-en="Your Name" data-fr="Votre Nom">Your Name</label>
+                            </div>
+                            
+                            <div class="form__group">
+                                <input type="email" id="email" name="email" class="form__input" placeholder=" " required>
+                                <label for="email" class="form__label" data-en="Your Email" data-fr="Votre Email">Your Email</label>
+                            </div>
+                            
+                            <div class="form__group">
+                                <textarea id="message" name="message" class="form__input form__textarea" placeholder=" " required></textarea>
+                                <label for="message" class="form__label" data-en="Your Message" data-fr="Votre Message">Your Message</label>
+                            </div>
+                            
+                            <button type="submit" class="button button--primary form__button" data-en="Send Message" data-fr="Envoyer le Message">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <i class="fas fa-phone contact__icon"></i>
+                            <div class="contact__details">
+                                <h4 class="contact__title" data-en="Phone" data-fr="Téléphone">Phone</h4>
+                                <a href="https://wa.me/237658332232" class="contact__link">+237 658 33 22 32</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <i class="fas fa-envelope contact__icon"></i>
+                            <div class="contact__details">
+                                <h4 class="contact__title" data-en="Email" data-fr="Email">Email</h4>
+                                <a href="mailto:Maxhightech.1er@gmail.com" class="contact__link">Maxhightech.1er@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <i class="fas fa-map-marker-alt contact__icon"></i>
+                            <div class="contact__details">
+                                <h4 class="contact__title" data-en="Location" data-fr="Localisation">Location</h4>
+                                <span class="contact__text">N'Djamena, Chad</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__whatsapp">
+                            <a href="https://wa.me/237658332232" class="button button--whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                                <span data-en="Chat on WhatsApp" data-fr="Discuter sur WhatsApp">Chat on WhatsApp</span>
+                            </a>
+                        </div>
+                        
+                        <div class="contact__social">
+                            <a href="#" class="contact__social-link">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="contact__social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="contact__social-link">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Google Maps -->
+                <div class="contact__map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.6177282857!2d15.044444!3d12.134444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDA4JzA0LjAiTiAxNcKwMDInNDAuMCJF!5e0!3m2!1sen!2s!4v1234567890"
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <img src="src/images/favicon.png" alt="Mix Tech Logo" class="footer__logo-img">
+                    <span class="footer__logo-text">Mix Tech</span>
+                </div>
+                <p class="footer__description" data-en="Innovative digital solutions for modern businesses. Transform your ideas into reality with our cutting-edge technology." data-fr="Solutions numériques innovantes pour les entreprises modernes. Transformez vos idées en réalité avec notre technologie de pointe.">
+                    Innovative digital solutions for modern businesses. Transform your ideas into reality with our cutting-edge technology.
+                </p>
+            </div>
+            
+            <div class="footer__links">
+                <h4 class="footer__title" data-en="Quick Links" data-fr="Liens Rapides">Quick Links</h4>
+                <ul class="footer__list">
+                    <li><a href="#home" class="footer__link" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="#about" class="footer__link" data-en="About" data-fr="À propos">About</a></li>
+                    <li><a href="#services" class="footer__link" data-en="Services" data-fr="Services">Services</a></li>
+                    <li><a href="#contact" class="footer__link" data-en="Contact" data-fr="Contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer__contact">
+                <h4 class="footer__title" data-en="Contact Info" data-fr="Informations de Contact">Contact Info</h4>
+                <div class="footer__contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+237 658 33 22 32</span>
+                </div>
+                <div class="footer__contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>Maxhightech.1er@gmail.com</span>
+                </div>
+                <div class="footer__contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>N'Djamena, Chad</span>
+                </div>
+            </div>
+            
+            <div class="footer__social">
+                <h4 class="footer__title" data-en="Follow Us" data-fr="Suivez-nous">Follow Us</h4>
+                <div class="footer__social-links">
+                    <a href="#" class="footer__social-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer__bottom">
+            <div class="container">
+                <p class="footer__copy" data-en="© 2024 Mix Tech. All rights reserved." data-fr="© 2024 Mix Tech. Tous droits réservés.">
+                    © 2024 Mix Tech. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Up Button -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fas fa-arrow-up scrollup__icon"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="src/js/main.js"></script>
+</body>
+</html>
+
